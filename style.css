@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+
+    background:
+        linear-gradient(
+            rgba(20, 55, 100, 0.15),
+            rgba(20, 55, 100, 0.15)
+        ),
+        url("https://images.unsplash.com/photo-1534088568595-a066f410bcda?auto=format&fit=crop&w=1920&q=85")
+        center / cover no-repeat fixed;
+}
+
+.weather-container {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px rgba(20, 55, 100, 0.2);
+}
+
+h1 {
+    color: #17365d;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.weather-container > p {
+    text-align: center;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+#weather-form label {
+    display: block;
+    color: #17365d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+#city-input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #b8cbe3;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+#search-btn {
+    padding: 12px 22px;
+    background: #205b9b;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#search-btn:hover {
+    background: #17365d;
+}
+
+#search-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#error-message {
+    color: #dc2626;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+#weather-result {
+    display: none;
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.65);
+    text-align: center;
+}
+
+#city-name {
+    font-size: 25px;
+    margin-bottom: 20px;
+    color: #173b5b;
+}
+
+#weather-icon {
+    font-size: 85px;
+    line-height: 1.2;
+}
+
+#temperature {
+    font-size: 36px;
+    font-weight: bold;
+    color: #173b5b;
+}
+
+#weather-description {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+#humidity,
+#wind-speed {
+    font-size: 15px;
+    margin: 8px 0;
+    color: #31536b;
+}
+
+#last-updated {
+    margin-top: 28px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(100, 116, 139, 0.25);
+    font-size: 13px;
+    color: #64748b;
+}
+
+
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .weather-info {
+    gap: 12px;
+}
+
+#weather-icon {
+    font-size: 65px;
+}
+
+.weather-details #temperature {
+    font-size: 32px;
+}
+
+.weather-details #humidity,
+.weather-details #wind-speed {
+    font-size: 13px;
+}
+}
+.weather-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.weather-details {
+    flex: 1;
+}
+
+#weather-icon {
+    font-size: 90px;
+    flex-shrink: 0;
+}
+
+.weather-details #temperature {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.weather-details #weather-description {
+    margin-bottom: 15px;
+}

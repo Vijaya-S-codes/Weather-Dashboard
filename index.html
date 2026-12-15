@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A real-time weather dashboard">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="weather-container">
+
+        <h1>Weather Dashboard</h1>
+        <p>Check the current weather in your city</p>
+
+        <form id="weather-form">
+            <label for="city-input">Enter City Name</label>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Enter a city..."
+                    autocomplete="off"
+                >
+                <button type="submit" id="search-btn">
+                    Search
+                </button>
+            </div>
+        </form>
+
+        <p id="error-message" role="alert"></p>
+
+        <section id="weather-result" aria-live="polite">
+    <h2 id="city-name"></h2>
+    <div class="weather-info">
+    <p id="weather-icon"></p>
+
+    <div class="weather-details">
+        <p id="temperature"></p>
+        <p id="weather-description"></p>
+        <p id="humidity"></p>
+        <p id="wind-speed"></p>
+    </div>
+</div>
+    <p id="last-updated"></p>
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
